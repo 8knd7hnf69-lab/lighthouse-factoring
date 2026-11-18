@@ -1,0 +1,130 @@
+{
+  "seo": {
+    "title": "Lighthouse Factoring · Factoring voor het mkb",
+    "description": "American Factoring met 100% uitbetaling of Traditional Factoring met 60% van je debiteurenportefeuille. Factoring voor mkb-ondernemers met €100.000 tot €1 miljoen omzet, vanaf 2,9%.",
+    "share_image": "/images/foto-hero-texel.jpg"
+  },
+  "bedrijf": {
+    "naam": "Lighthouse Factoring B.V. i.o.",
+    "tagline": "HELDER. EERLIJK. VOORUIT.",
+    "juridische_tekst": ""
+  },
+  "hero": {
+    "label": "Factoring voor het mkb",
+    "title": "Werkkapitaal, helder geregeld.",
+    "lead": "Je klanten betalen over 30 of 60 dagen. Je leveranciers en salarissen wachten niet zo lang. Lighthouse Factoring zet je openstaande facturen om in werkkapitaal, met een vergoeding die je vooraf kent.",
+    "button_primary": "Bereken je kosten",
+    "button_secondary": "Zo werkt het",
+    "background": "/images/foto-hero-texel.jpg",
+    "facts": [
+      { "bold": "B2B", "text": "facturen" },
+      { "bold": "100%", "text": "uitbetaald met American Factoring" },
+      { "bold": "€100k – €1m", "text": "jaaromzet" },
+      { "bold": "60%", "text": "van je portefeuille met Traditional Factoring" }
+    ]
+  },
+  "voor_wie": {
+    "label": "Voor wie",
+    "title": "Voor ondernemers die sneller groeien dan hun debiteuren betalen",
+    "lead": "Je hebt goede klanten en een volle orderportefeuille, maar je geld staat vast in facturen. Factoring maakt dat geld vrij zonder dat je een bankkrediet hoeft af te sluiten.",
+    "image": "/images/foto-4-witte-vuurtoren-kust.jpg",
+    "image_alt": "Witte vuurtoren op een rotskust boven een woelige zee",
+    "items": [
+      { "label": "Omzet", "text": "Tussen €100.000 en €1 miljoen per jaar" },
+      { "label": "Klanten", "text": "Zakelijke afnemers (B2B) met een vaste betaaltermijn" },
+      { "label": "Sectoren", "text": "Groothandel, transport, bouw, productie, zakelijke dienstverlening" },
+      { "label": "Behoefte", "text": "Groei financieren, seizoenspieken opvangen, sneller inkopen" }
+    ]
+  },
+  "producten": {
+    "label": "Twee vormen van factoring",
+    "title": "American of Traditional: kies wat bij je bedrijf past",
+    "lead": "Bij beide vormen financieren we je debiteuren als geheel, nooit een losse selectie. Het verschil zit in hoeveel je uitbetaald krijgt en hoe de zekerheid is geregeld.",
+    "american": {
+      "tag": "American Factoring",
+      "title": "100% van elke factuur direct uitbetaald",
+      "text": "We financieren altijd al je facturen, nooit een deel. Elke factuur die je verstuurt, betalen we volledig aan je uit.",
+      "button": "Bereken American Factoring",
+      "specs": [
+        { "label": "Wat we financieren", "value": "Al je facturen" },
+        { "label": "Uitbetaling", "value": "100% van het factuurbedrag" },
+        { "label": "Vergoeding", "value": "Vanaf 2,9% van het factuurbedrag" }
+      ]
+    },
+    "traditional": {
+      "tag": "Traditional Factoring",
+      "title": "60% van je debiteurenportefeuille als werkkapitaal",
+      "text": "We financieren 60% van je openstaande debiteuren. Je volledige portefeuille dient als onderpand en wordt verpand via een pandakte.",
+      "button": "Bereken Traditional Factoring",
+      "specs": [
+        { "label": "Wat we financieren", "value": "60% van je portefeuille" },
+        { "label": "Onderpand", "value": "Je volledige debiteurenportefeuille" },
+        { "label": "Vastlegging", "value": "Pandakte" },
+        { "label": "Vergoeding", "value": "Vanaf 2,9% over het gefinancierde deel" }
+      ]
+    }
+  },
+  "werkwijze": {
+    "label": "Werkwijze",
+    "title": "Van debiteuren naar werkkapitaal in vier stappen",
+    "lead": "Je blijft zelf factureren zoals je gewend bent. Wij financieren je debiteuren en wachten op je klanten.",
+    "steps": [
+      { "title": "Debiteuren aanleveren", "text": "Je deelt al je facturen of je volledige debiteurenlijst met ons." },
+      { "title": "Beoordeling", "text": "We kijken naar je debiteuren en hun betaalgedrag, niet alleen naar je eigen balans." },
+      { "title": "Uitbetaling", "text": "100% van elke factuur bij American Factoring, of 60% van je portefeuille bij Traditional Factoring." },
+      { "title": "Afrekening", "text": "Je klanten betalen hun facturen. Wij rekenen de afgesproken vergoeding met je af." }
+    ]
+  },
+  "rekenvoorbeeld": {
+    "label": "Rekenvoorbeeld",
+    "title": "Hoeveel werkkapitaal maak je vrij?",
+    "lead": "Kies de vorm van factoring, vul een bedrag in en zie direct wat je ontvangt en wat het kost. De vergoeding begint bij 2,9% van het factuurbedrag.",
+    "image": "/images/sectie-cashflow.svg",
+    "image_alt": "Een stapel facturen met een pijl naar een stapel munten",
+    "tarief_vanaf": 2.9,
+    "tarief_max": 6,
+    "traditional_percentage": 60,
+    "voorbeeldbedrag": "100.000",
+    "tarief_toelichting": "Vanaf 2,9%. Je werkelijke tarief hangt af van je debiteuren en je omzet en krijg je vooraf op papier.",
+    "button": "Vraag je eigen tarief aan"
+  },
+  "waarom": {
+    "label": "Waarom Lighthouse",
+    "title": "Helder. Eerlijk. Vooruit.",
+    "lead": "Een vuurtoren belooft niets. Hij laat zien waar je bent en waar je heen kunt. Zo kijken wij ook naar financiering.",
+    "image": "/images/foto-5-rood-wit-landschap.jpg",
+    "image_alt": "Gestreepte vuurtoren in een kustlandschap",
+    "pillars": [
+      { "icon": "/images/icoon-factuur.svg", "tag": "Helder", "title": "Eén vergoeding, vooraf bekend", "text": "Vanaf 2,9% van het factuurbedrag. Je weet vooraf wat het kost, zonder posten die pas later op de afrekening verschijnen." },
+      { "icon": "/images/icoon-zekerheid.svg", "tag": "Eerlijk", "title": "Zekerheid via een pandakte", "text": "De afspraken over je facturen leggen we vast in een pandakte. Dat geeft beide partijen duidelijkheid over wat van wie is." },
+      { "icon": "/images/icoon-partnerschap.svg", "tag": "Vooruit", "title": "Een vast aanspreekpunt", "text": "Je praat met mensen die je bedrijf kennen. Groeit je omzet, dan groeit de financiering mee." }
+    ]
+  },
+  "vragen": {
+    "label": "Veelgestelde vragen",
+    "title": "Wat ondernemers ons vaak vragen",
+    "lead": "Staat je vraag er niet tussen? Neem contact op, dan lopen we je situatie samen door.",
+    "items": [
+      { "question": "Wat is factoring precies?", "answer": "Bij factoring financiert een factoringmaatschappij je openstaande facturen. Bij Lighthouse kies je tussen American Factoring (100% van elke factuur uitbetaald) en Traditional Factoring (60% van je debiteurenportefeuille). Je betaalt daarvoor een vergoeding. Het is geen lening op je balans maar financiering op basis van je debiteuren." },
+      { "question": "Wat kost factoring?", "answer": "De vergoeding begint bij 2,9% van het factuurbedrag. Het precieze percentage hangt af van je debiteuren en hun kredietwaardigheid. Met het rekenvoorbeeld hierboven krijg je een eerste indruk. Je persoonlijke tarief ontvang je schriftelijk voordat je iets tekent." },
+      { "question": "Merken mijn klanten dat ik factoring gebruik?", "answer": "Dat hangt af van de vorm die bij je bedrijf past. We bespreken vooraf hoe de betaling en communicatie met je klanten lopen, zodat je relatie met hen voorop blijft staan." },
+      { "question": "Moet ik al mijn facturen inbrengen?", "answer": "Ja. Bij American Factoring financieren we altijd al je facturen, nooit een deel. Bij Traditional Factoring nemen we je volledige debiteurenportefeuille in onderpand en financieren we 60% ervan." },
+      { "question": "Wat heb ik nodig om te starten?", "answer": "Een recente debiteurenlijst, je jaarcijfers en een inschrijving bij de Kamer van Koophandel. Na een kennismakingsgesprek ontvang je een voorstel." }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Plan een kennismaking",
+    "lead": "Laat je gegevens achter. We nemen contact op voor een vrijblijvend gesprek over je debiteuren en je financieringsbehoefte.",
+    "email": "",
+    "telefoon": "",
+    "adres": "",
+    "omzet_options": ["€100.000 – €250.000", "€250.000 – €500.000", "€500.000 – €1.000.000", "Meer dan €1.000.000"],
+    "placeholder": "Bijvoorbeeld: we hebben veel facturen met 60 dagen betaaltermijn en willen sneller kunnen inkopen.",
+    "button": "Verstuur aanvraag",
+    "msg_success": "Bedankt, je bericht is verstuurd. We nemen zo snel mogelijk contact met je op.",
+    "msg_error": "Versturen is niet gelukt. Probeer het later opnieuw.",
+    "bedankt_title": "Bedankt voor je bericht",
+    "bedankt_text": "We hebben je aanvraag ontvangen en nemen zo snel mogelijk contact met je op."
+  }
+}

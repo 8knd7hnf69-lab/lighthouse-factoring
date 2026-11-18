@@ -1,0 +1,278 @@
+{{> head}}
+{{> header}}
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-bg" src="{{hero.background}}" alt="">
+    <div class="wrap">
+      <div class="hero-copy">
+        <div class="eyebrow">{{hero.label}}</div>
+        <h1>{{hero.title}}</h1>
+        <hr class="rule">
+        <p>{{hero.lead}}</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#rekenvoorbeeld">{{hero.button_primary}}</a>
+          <a class="btn btn-ghost" href="#werkwijze">{{hero.button_secondary}}</a>
+        </div>
+        <div class="hero-facts">
+          {{#hero.facts}}<span><b>{{bold}}</b> {{text}}</span>
+          {{/hero.facts}}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voor-wie">
+    <div class="wrap split">
+      <div class="stack">
+        <div class="eyebrow">{{voor_wie.label}}</div>
+        <h2>{{voor_wie.title}}</h2>
+        <p class="lead">{{voor_wie.lead}}</p>
+        <ul class="fit-list">
+          {{#voor_wie.items}}<li><span class="k">{{label}}</span><span>{{text}}</span></li>
+          {{/voor_wie.items}}
+        </ul>
+      </div>
+      <figure class="photo"><img src="{{voor_wie.image}}" alt="{{voor_wie.image_alt}}" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section id="vormen" class="steps-band">
+    <div class="wrap">
+      <div class="steps-head">
+        <div class="eyebrow">{{producten.label}}</div>
+        <h2>{{producten.title}}</h2>
+        <p class="lead">{{producten.lead}}</p>
+      </div>
+      <div class="products">
+        <article class="product product-gold">
+          <div class="product-head"><span class="tag">{{producten.american.tag}}</span><h3>{{producten.american.title}}</h3></div>
+          <p>{{producten.american.text}}</p>
+          <dl class="spec">
+            {{#producten.american.specs}}<div><dt>{{label}}</dt><dd>{{value}}</dd></div>
+            {{/producten.american.specs}}
+          </dl>
+          <a class="btn btn-navy" href="#rekenvoorbeeld" data-product="american">{{producten.american.button}}</a>
+        </article>
+        <article class="product">
+          <div class="product-head"><span class="tag">{{producten.traditional.tag}}</span><h3>{{producten.traditional.title}}</h3></div>
+          <p>{{producten.traditional.text}}</p>
+          <dl class="spec">
+            {{#producten.traditional.specs}}<div><dt>{{label}}</dt><dd>{{value}}</dd></div>
+            {{/producten.traditional.specs}}
+          </dl>
+          <a class="btn btn-navy" href="#rekenvoorbeeld" data-product="traditional">{{producten.traditional.button}}</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="werkwijze">
+    <div class="wrap">
+      <div class="steps-head">
+        <div class="eyebrow">{{werkwijze.label}}</div>
+        <h2>{{werkwijze.title}}</h2>
+        <p class="lead">{{werkwijze.lead}}</p>
+      </div>
+      <ol class="steps">
+        {{#werkwijze.steps}}<li><h3>{{title}}</h3><p>{{text}}</p></li>
+        {{/werkwijze.steps}}
+      </ol>
+    </div>
+  </section>
+
+  <section id="rekenvoorbeeld">
+    <div class="wrap">
+      <div class="split">
+        <div class="stack">
+          <div class="eyebrow">{{rekenvoorbeeld.label}}</div>
+          <h2>{{rekenvoorbeeld.title}}</h2>
+          <p class="lead">{{rekenvoorbeeld.lead}}</p>
+        </div>
+        <figure><img src="{{rekenvoorbeeld.image}}" alt="{{rekenvoorbeeld.image_alt}}" loading="lazy"></figure>
+      </div>
+
+      <div class="calc">
+        <form class="calc-in" id="calc" onsubmit="return false" data-share="{{rekenvoorbeeld.traditional_percentage}}">
+          <div class="field">
+            <span style="font-size:14px;font-weight:600">Vorm van factoring</span>
+            <div class="seg" role="radiogroup" aria-label="Vorm van factoring">
+              <input type="radio" name="product" id="p-am" value="american" checked><label for="p-am">American · 100%</label>
+              <input type="radio" name="product" id="p-tr" value="traditional"><label for="p-tr">Traditional · {{rekenvoorbeeld.traditional_percentage}}%</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="bedrag" id="bedrag-label">Gefactureerd bedrag (excl. btw)</label>
+            <div class="money"><span>€</span><input id="bedrag" inputmode="numeric" value="{{rekenvoorbeeld.voorbeeldbedrag}}" aria-describedby="bedrag-hint"></div>
+            <span class="note" id="bedrag-hint">Het totaal van je openstaande facturen. Bij American Factoring financieren we ze allemaal.</span>
+          </div>
+          <div class="field">
+            <label for="tarief">Vergoeding <output id="tarief-out"></output></label>
+            <input type="range" id="tarief" min="{{rekenvoorbeeld.tarief_vanaf}}" max="{{rekenvoorbeeld.tarief_max}}" step="0.1" value="{{rekenvoorbeeld.tarief_vanaf}}">
+            <span class="note">{{rekenvoorbeeld.tarief_toelichting}}</span>
+          </div>
+        </form>
+
+        <div class="calc-out" aria-live="polite">
+          <div class="out-big">
+            <span class="lbl">Direct op je rekening</span>
+            <span class="val" id="o-uit"></span>
+            <span class="note" id="o-uit-note"></span>
+          </div>
+          <ul class="legend">
+            <li><span class="dot" style="background:var(--gold)"></span><span id="o-a-lbl">Uitbetaald</span><span class="v" id="o-a"></span></li>
+            <li><span class="dot" style="background:#E57368"></span><span>Vergoeding Lighthouse</span><span class="v" id="o-c"></span></li>
+            <li><span class="dot" style="background:#A9B1BD"></span><span>Netto voor jou</span><span class="v" id="o-n"></span></li>
+          </ul>
+          <p class="note" id="o-sum"></p>
+          <a class="btn btn-gold" href="#contact">{{rekenvoorbeeld.button}}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="waarom" class="steps-band">
+    <div class="wrap">
+      <div class="split flip">
+        <div class="stack">
+          <div class="eyebrow">{{waarom.label}}</div>
+          <h2>{{waarom.title}}</h2>
+          <p class="lead">{{waarom.lead}}</p>
+        </div>
+        <figure class="photo wide"><img src="{{waarom.image}}" alt="{{waarom.image_alt}}" loading="lazy"></figure>
+      </div>
+      <div class="pillars">
+        {{#waarom.pillars}}<article class="pillar">
+          <div class="ico"><img src="{{icon}}" alt=""></div>
+          <span class="tag">{{tag}}</span>
+          <h3>{{title}}</h3>
+          <p>{{text}}</p>
+        </article>
+        {{/waarom.pillars}}
+      </div>
+    </div>
+  </section>
+
+  <section id="vragen">
+    <div class="wrap faq">
+      <div class="stack">
+        <div class="eyebrow">{{vragen.label}}</div>
+        <h2>{{vragen.title}}</h2>
+        <p class="lead">{{vragen.lead}}</p>
+      </div>
+      <div>
+        {{#vragen.items}}<details>
+          <summary>{{question}}</summary>
+          <p>{{answer}}</p>
+        </details>
+        {{/vragen.items}}
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap contact-grid">
+      <div class="stack">
+        <div class="eyebrow">{{contact.label}}</div>
+        <h2>{{contact.title}}</h2>
+        <p class="lead">{{contact.lead}}</p>
+        <div class="contact-facts">
+          {{#contact.email}}<div><span>E-mail</span><span>{{contact.email}}</span></div>{{/contact.email}}
+          {{#contact.telefoon}}<div><span>Telefoon</span><span>{{contact.telefoon}}</span></div>{{/contact.telefoon}}
+          {{#contact.adres}}<div><span>Adres</span><span>{{contact.adres}}</span></div>{{/contact.adres}}
+        </div>
+      </div>
+      <form class="cform" id="cform" name="contact" action="/bedankt/" method="post" data-netlify="true" netlify-honeypot="bot-field" novalidate data-success="{{contact.msg_success}}" data-error="{{contact.msg_error}}">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hp" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label>Laat dit veld leeg<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label>Naam<input id="c-naam" name="naam" autocomplete="name" required></label>
+        <label>Bedrijf<input id="c-bedrijf" name="bedrijf" autocomplete="organization" required></label>
+        <label>E-mail<input id="c-mail" name="email" type="email" autocomplete="email" required></label>
+        <label>Telefoon<input id="c-tel" name="telefoon" type="tel" autocomplete="tel"></label>
+        <label class="full">Jaaromzet
+          <select id="c-omzet" name="omzet">
+            {{#contact.omzet_options}}<option>{{.}}</option>
+            {{/contact.omzet_options}}
+          </select>
+        </label>
+        <label class="full">Waar kunnen we je mee helpen?<textarea id="c-vraag" name="vraag" placeholder="{{contact.placeholder}}"></textarea></label>
+        <div class="full" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px">
+          <button class="btn btn-gold" type="submit">{{contact.button}}</button>
+          <span class="msg" id="c-msg" role="status"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+{{> footer}}
+
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const eur = new Intl.NumberFormat('nl-NL', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  const pct = (n) => n.toLocaleString('nl-NL', { maximumFractionDigits: 1 }) + '%';
+  const SHARE = (+$('calc').dataset.share || 60) / 100;
+  const SP = pct(SHARE * 100);
+
+  function parseAmount(s) {
+    const n = parseInt(String(s).replace(/[^\d]/g, ''), 10);
+    return isNaN(n) ? 0 : n;
+  }
+
+  function calc() {
+    const bedrag = parseAmount($('bedrag').value);
+    const trad = document.querySelector('input[name=product]:checked').value === 'traditional';
+    const tarief = +$('tarief').value;
+    const share = trad ? SHARE : 1;
+    $('tarief-out').textContent = pct(tarief);
+    $('bedrag-label').textContent = trad ? 'Openstaande debiteurenportefeuille (excl. btw)' : 'Gefactureerd bedrag (excl. btw)';
+    $('bedrag-hint').textContent = trad ? 'Je volledige portefeuille dient als onderpand; we financieren ' + SP + ' ervan.' : 'Het totaal van je openstaande facturen. Bij American Factoring financieren we ze allemaal.';
+    const uit = Math.round(bedrag * share);
+    const kosten = Math.round(uit * tarief / 100);
+    $('o-uit').textContent = eur.format(uit);
+    $('o-uit-note').textContent = trad ? SP + ' van je debiteurenportefeuille, na goedkeuring' : '100% van het gefactureerde bedrag, na goedkeuring';
+    $('o-a-lbl').textContent = trad ? 'Gefinancierd (' + SP + ')' : 'Uitbetaald (100%)';
+    $('o-a').textContent = eur.format(uit);
+    $('o-c').textContent = eur.format(kosten);
+    $('o-n').textContent = eur.format(uit - kosten);
+    $('o-sum').textContent = trad ? 'Vergoeding: ' + pct(tarief) + ' over het gefinancierde deel (' + SP + ' van ' + eur.format(bedrag) + ').' : 'Vergoeding: ' + pct(tarief) + ' van het factuurbedrag (' + eur.format(bedrag) + ').';
+  }
+
+  document.querySelectorAll('[data-product]').forEach((a) => a.addEventListener('click', () => {
+    $(a.dataset.product === 'traditional' ? 'p-tr' : 'p-am').checked = true; calc();
+  }));
+  $('bedrag').addEventListener('input', calc);
+  $('bedrag').addEventListener('blur', () => {
+    const n = parseAmount($('bedrag').value);
+    $('bedrag').value = n ? n.toLocaleString('nl-NL') : '';
+  });
+  document.querySelectorAll('#calc input').forEach((el) => el.addEventListener('input', calc));
+  calc();
+  const eerste = document.querySelector('#vragen details');
+  if (eerste) eerste.open = true;
+
+  const form = $('cform'), msg = $('c-msg');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const missing = ['c-naam', 'c-bedrijf', 'c-mail'].filter((id) => !$(id).value.trim());
+    if (missing.length) { msg.textContent = 'Vul je naam, bedrijf en e-mailadres in.'; $(missing[0]).focus(); return; }
+    if (!$('c-mail').checkValidity()) { msg.textContent = 'Controleer je e-mailadres.'; $('c-mail').focus(); return; }
+    const btn = form.querySelector('button[type=submit]');
+    btn.disabled = true;
+    msg.textContent = 'Bezig met versturen…';
+    try {
+      const body = new URLSearchParams(new FormData(form)).toString();
+      const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+      if (!res.ok) throw new Error();
+      form.reset();
+      msg.textContent = form.dataset.success;
+    } catch (err) {
+      msg.textContent = form.dataset.error;
+    }
+    btn.disabled = false;
+  });
+})();
+</script>
+</body>
+</html>

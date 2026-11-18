@@ -1,0 +1,20 @@
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <img src="/images/lighthouse-logo-horizontaal-diap.svg" alt="Lighthouse Factoring">
+      <div class="tagline">{{bedrijf.tagline}}</div>
+    </div>
+    <div>
+      <h4>Factoring</h4>
+      <ul><li><a href="/#werkwijze">{{werkwijze.label}}</a></li><li><a href="/#rekenvoorbeeld">{{rekenvoorbeeld.label}}</a></li><li><a href="/#vragen">{{vragen.label}}</a></li></ul>
+    </div>
+    <div>
+      <h4>Lighthouse</h4>
+      <ul><li><a href="/#waarom">Over ons</a></li><li><a href="/#contact">{{contact.label}}</a></li></ul>
+    </div>
+    <div class="legal">
+      <span>© {{@year}} {{bedrijf.naam}}</span>
+      {{#bedrijf.juridische_tekst}}<span>{{bedrijf.juridische_tekst}}</span>{{/bedrijf.juridische_tekst}}
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,333 @@
+media:
+  input: images
+  output: /images
+  categories:
+  - image
+content:
+- name: nl
+  label: Website
+  type: file
+  path: content/nl.json
+  format: json
+  fields:
+  - name: seo
+    label: Zoekmachines (Google)
+    type: object
+    fields:
+    - name: title
+      label: Kop
+      type: string
+    - name: description
+      label: Omschrijving
+      type: text
+    - name: share_image
+      label: Deelafbeelding (LinkedIn e.d.)
+      type: image
+  - name: bedrijf
+    label: Bedrijf
+    type: object
+    fields:
+    - name: naam
+      label: Naam
+      type: string
+    - name: tagline
+      label: Tagline in de footer
+      type: string
+    - name: juridische_tekst
+      label: Extra regel onderaan (bijv. KvK-nummer)
+      type: string
+  - name: hero
+    label: Bovenaan (hero)
+    type: object
+    fields:
+    - name: label
+      label: Klein label boven de kop
+      type: string
+    - name: title
+      label: Kop
+      type: string
+    - name: lead
+      label: Intro
+      type: text
+    - name: button_primary
+      label: Gouden knop
+      type: string
+    - name: button_secondary
+      label: Tweede knop
+      type: string
+    - name: background
+      label: Achtergrondfoto
+      type: image
+    - name: facts
+      label: Kerncijfers onder de knoppen
+      type: object
+      list: true
+      fields:
+      - name: bold
+        label: Vetgedrukt
+        type: string
+      - name: text
+        label: Tekst
+        type: text
+  - name: voor_wie
+    label: Voor wie
+    type: object
+    fields:
+    - name: label
+      label: Klein label boven de kop
+      type: string
+    - name: title
+      label: Kop
+      type: string
+    - name: lead
+      label: Intro
+      type: text
+    - name: image
+      label: Foto
+      type: image
+    - name: image_alt
+      label: Omschrijving van de foto (voor blinden en Google)
+      type: string
+    - name: items
+      label: Regels
+      type: object
+      list: true
+      fields:
+      - name: label
+        label: Klein label boven de kop
+        type: string
+      - name: text
+        label: Tekst
+        type: text
+  - name: producten
+    label: American en Traditional Factoring
+    type: object
+    fields:
+    - name: label
+      label: Klein label boven de kop
+      type: string
+    - name: title
+      label: Kop
+      type: string
+    - name: lead
+      label: Intro
+      type: text
+    - name: american
+      label: American Factoring
+      type: object
+      fields:
+      - name: tag
+        label: Naam product
+        type: string
+      - name: title
+        label: Kop
+        type: string
+      - name: text
+        label: Tekst
+        type: text
+      - name: button
+        label: Tekst op de knop
+        type: string
+      - name: specs
+        label: Kenmerken
+        type: object
+        list: true
+        fields:
+        - name: label
+          label: Klein label boven de kop
+          type: string
+        - name: value
+          label: Waarde
+          type: string
+    - name: traditional
+      label: Traditional Factoring
+      type: object
+      fields:
+      - name: tag
+        label: Naam product
+        type: string
+      - name: title
+        label: Kop
+        type: string
+      - name: text
+        label: Tekst
+        type: text
+      - name: button
+        label: Tekst op de knop
+        type: string
+      - name: specs
+        label: Kenmerken
+        type: object
+        list: true
+        fields:
+        - name: label
+          label: Klein label boven de kop
+          type: string
+        - name: value
+          label: Waarde
+          type: string
+  - name: werkwijze
+    label: Werkwijze
+    type: object
+    fields:
+    - name: label
+      label: Klein label boven de kop
+      type: string
+    - name: title
+      label: Kop
+      type: string
+    - name: lead
+      label: Intro
+      type: text
+    - name: steps
+      label: Stappen
+      type: object
+      list: true
+      fields:
+      - name: title
+        label: Kop
+        type: string
+      - name: text
+        label: Tekst
+        type: text
+  - name: rekenvoorbeeld
+    label: Rekenvoorbeeld
+    type: object
+    fields:
+    - name: label
+      label: Klein label boven de kop
+      type: string
+    - name: title
+      label: Kop
+      type: string
+    - name: lead
+      label: Intro
+      type: text
+    - name: image
+      label: Foto
+      type: image
+    - name: image_alt
+      label: Omschrijving van de foto (voor blinden en Google)
+      type: string
+    - name: tarief_vanaf
+      label: Laagste vergoeding (%)
+      type: number
+    - name: tarief_max
+      label: Hoogste vergoeding in de schuif (%)
+      type: number
+    - name: traditional_percentage
+      label: Percentage Traditional Factoring
+      type: number
+    - name: voorbeeldbedrag
+      label: Voorbeeldbedrag (bijv. 100.000)
+      type: string
+    - name: tarief_toelichting
+      label: Uitleg onder de schuif
+      type: text
+    - name: button
+      label: Tekst op de knop
+      type: string
+  - name: waarom
+    label: Waarom Lighthouse
+    type: object
+    fields:
+    - name: label
+      label: Klein label boven de kop
+      type: string
+    - name: title
+      label: Kop
+      type: string
+    - name: lead
+      label: Intro
+      type: text
+    - name: image
+      label: Foto
+      type: image
+    - name: image_alt
+      label: Omschrijving van de foto (voor blinden en Google)
+      type: string
+    - name: pillars
+      label: Drie kernwaarden
+      type: object
+      list: true
+      fields:
+      - name: icon
+        label: Icoon
+        type: image
+      - name: tag
+        label: Naam product
+        type: string
+      - name: title
+        label: Kop
+        type: string
+      - name: text
+        label: Tekst
+        type: text
+  - name: vragen
+    label: Veelgestelde vragen
+    type: object
+    fields:
+    - name: label
+      label: Klein label boven de kop
+      type: string
+    - name: title
+      label: Kop
+      type: string
+    - name: lead
+      label: Intro
+      type: text
+    - name: items
+      label: Regels
+      type: object
+      list: true
+      fields:
+      - name: question
+        label: Vraag
+        type: string
+      - name: answer
+        label: Antwoord
+        type: text
+  - name: contact
+    label: Contact
+    type: object
+    fields:
+    - name: label
+      label: Klein label boven de kop
+      type: string
+    - name: title
+      label: Kop
+      type: string
+    - name: lead
+      label: Intro
+      type: text
+    - name: email
+      label: E-mailadres (leeg = niet tonen)
+      type: string
+    - name: telefoon
+      label: Telefoon (leeg = niet tonen)
+      type: string
+    - name: adres
+      label: Adres (leeg = niet tonen)
+      type: string
+    - name: omzet_options
+      label: Keuzes jaaromzet
+      type: string
+      list: true
+    - name: placeholder
+      label: Voorbeeldtekst in het berichtveld
+      type: text
+    - name: button
+      label: Tekst op de knop
+      type: string
+    - name: msg_success
+      label: Melding na versturen
+      type: string
+    - name: msg_error
+      label: Melding als versturen mislukt
+      type: string
+    - name: bedankt_title
+      label: Kop bedankpagina
+      type: string
+    - name: bedankt_text
+      label: Tekst bedankpagina
+      type: text
