@@ -331,3 +331,233 @@ content:
     - name: bedankt_text
       label: Tekst bedankpagina
       type: text
+  - name: obligaties
+    label: Obligatiepagina
+    type: object
+    fields:
+    - name: label
+      label: Naam in het menu
+      type: string
+    - name: seo_title
+      label: Titel voor Google
+      type: string
+    - name: seo_description
+      label: Omschrijving voor Google
+      type: text
+    - name: title
+      label: Kop bovenaan
+      type: string
+    - name: lead
+      label: Intro bovenaan
+      type: text
+    - name: afm_vermelding
+      label: Verplichte AFM-zin (niet aanpassen zonder jurist)
+      type: string
+    - name: afm_symbool
+      label: AFM-symbool (afbeelding, denkend persoon met vraagteken)
+      type: image
+    - name: afm_toelichting
+      label: Toelichting onder de AFM-zin
+      type: text
+    - name: informatiedocument_tekst
+      label: Tekst van de link naar het informatiedocument
+      type: string
+    - name: informatiedocument_url
+      label: Link naar het informatiedocument (leeg = niet tonen)
+      type: string
+    - name: werking_label
+      label: Klein label boven de kop
+      type: string
+    - name: werking_title
+      label: Kop
+      type: string
+    - name: werking_lead
+      label: Intro
+      type: text
+    - name: werking_stappen
+      label: Stappen
+      type: object
+      list: true
+      fields:
+      - name: title
+        label: Kop
+        type: string
+      - name: text
+        label: Tekst
+        type: text
+    - name: series_label
+      label: Klein label boven de kop
+      type: string
+    - name: series_title
+      label: Kop
+      type: string
+    - name: series_lead
+      label: Intro
+      type: text
+    - name: series
+      label: Series
+      type: object
+      list: true
+      fields:
+      - name: tag
+        label: Serie
+        type: string
+      - name: title
+        label: Kop
+        type: string
+      - name: text
+        label: Tekst
+        type: text
+      - name: specs
+        label: Kenmerken (leeg laten = regel wordt niet getoond)
+        type: object
+        list: true
+        fields:
+        - name: label
+          label: Omschrijving
+          type: string
+        - name: value
+          label: Waarde
+          type: string
+    - name: zekerheid_label
+      label: Klein label boven de kop
+      type: string
+    - name: zekerheid_title
+      label: Kop
+      type: string
+    - name: zekerheid_lead
+      label: Intro
+      type: text
+    - name: zekerheid_image
+      label: Foto
+      type: image
+    - name: zekerheid_image_alt
+      label: Omschrijving van de foto (voor blinden en Google)
+      type: string
+    - name: zekerheid_items
+      label: Regels
+      type: object
+      list: true
+      fields:
+      - name: label
+        label: Klein label
+        type: string
+      - name: text
+        label: Tekst
+        type: text
+    - name: risico_label
+      label: Klein label boven de kop
+      type: string
+    - name: risico_title
+      label: Kop
+      type: string
+    - name: risico_lead
+      label: Intro
+      type: text
+    - name: risico_items
+      label: Risico's
+      type: object
+      list: true
+      fields:
+      - name: title
+        label: Kop
+        type: string
+      - name: text
+        label: Tekst
+        type: text
+    - name: form_label
+      label: Klein label boven de kop
+      type: string
+    - name: form_title
+      label: Kop boven het formulier
+      type: string
+    - name: form_lead
+      label: Intro bij het formulier
+      type: text
+    - name: form_serie_options
+      label: Keuzes serie
+      type: string
+      list: true
+    - name: form_bedrag_options
+      label: Keuzes bedrag
+      type: string
+      list: true
+    - name: form_placeholder
+      label: Voorbeeldtekst in het vragenveld
+      type: text
+    - name: form_button
+      label: Tekst op de knop
+      type: string
+    - name: form_akkoord
+      label: Tekst bij het vinkje
+      type: text
+  - name: privacy
+    label: Privacyverklaring
+    type: object
+    fields:
+    - name: label
+      label: Klein label boven de kop
+      type: string
+    - name: title
+      label: Kop
+      type: string
+    - name: lead
+      label: Intro
+      type: text
+    - name: laatst_bijgewerkt
+      label: Datum laatste wijziging
+      type: string
+    - name: organisatie
+      label: Gegevens van de onderneming
+      type: object
+      fields:
+      - name: naam
+        label: Naam
+        type: string
+      - name: email
+        label: E-mailadres voor privacyvragen
+        type: string
+      - name: telefoon
+        label: Telefoon (leeg = niet tonen)
+        type: string
+      - name: adres
+        label: Adres (leeg = niet tonen)
+        type: string
+      - name: kvk
+        label: KvK-nummer (leeg = niet tonen)
+        type: string
+    - name: gegevens_title
+      label: Kop boven de tabel
+      type: string
+    - name: gegevens_lead
+      label: Intro boven de tabel
+      type: text
+    - name: gegevens
+      label: Tabel met gegevens
+      type: object
+      list: true
+      fields:
+      - name: wat
+        label: Welke gegevens
+        type: text
+      - name: waarom
+        label: Waarvoor
+        type: text
+      - name: grondslag
+        label: Grondslag
+        type: text
+      - name: bewaartermijn
+        label: Hoe lang
+        type: text
+    - name: secties
+      label: Hoofdstukken
+      type: object
+      list: true
+      fields:
+      - name: title
+        label: Kop
+        type: string
+      - name: alineas
+        label: Alinea's
+        type: text
+        list: true

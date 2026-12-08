@@ -17,10 +17,22 @@
     "button_secondary": "Zo werkt het",
     "background": "/images/foto-hero-texel.jpg",
     "facts": [
-      { "bold": "B2B", "text": "facturen" },
-      { "bold": "100%", "text": "uitbetaald met American Factoring" },
-      { "bold": "€100k – €1m", "text": "jaaromzet" },
-      { "bold": "60%", "text": "van je portefeuille met Traditional Factoring" }
+      {
+        "bold": "B2B",
+        "text": "facturen"
+      },
+      {
+        "bold": "100%",
+        "text": "uitbetaald met American Factoring"
+      },
+      {
+        "bold": "€100k – €1m",
+        "text": "jaaromzet"
+      },
+      {
+        "bold": "60%",
+        "text": "van je portefeuille met Traditional Factoring"
+      }
     ]
   },
   "voor_wie": {
@@ -30,10 +42,22 @@
     "image": "/images/foto-4-witte-vuurtoren-kust.jpg",
     "image_alt": "Witte vuurtoren op een rotskust boven een woelige zee",
     "items": [
-      { "label": "Omzet", "text": "Tussen €100.000 en €1 miljoen per jaar" },
-      { "label": "Klanten", "text": "Zakelijke afnemers (B2B) met een vaste betaaltermijn" },
-      { "label": "Sectoren", "text": "Groothandel, transport, bouw, productie, zakelijke dienstverlening" },
-      { "label": "Behoefte", "text": "Groei financieren, seizoenspieken opvangen, sneller inkopen" }
+      {
+        "label": "Omzet",
+        "text": "Tussen €100.000 en €1 miljoen per jaar"
+      },
+      {
+        "label": "Klanten",
+        "text": "Zakelijke afnemers (B2B) met een vaste betaaltermijn"
+      },
+      {
+        "label": "Sectoren",
+        "text": "Groothandel, transport, bouw, productie, zakelijke dienstverlening"
+      },
+      {
+        "label": "Behoefte",
+        "text": "Groei financieren, seizoenspieken opvangen, sneller inkopen"
+      }
     ]
   },
   "producten": {
@@ -46,9 +70,18 @@
       "text": "We financieren altijd al je facturen, nooit een deel. Elke factuur die je verstuurt, betalen we volledig aan je uit.",
       "button": "Bereken American Factoring",
       "specs": [
-        { "label": "Wat we financieren", "value": "Al je facturen" },
-        { "label": "Uitbetaling", "value": "100% van het factuurbedrag" },
-        { "label": "Vergoeding", "value": "Vanaf 2,9% van het factuurbedrag" }
+        {
+          "label": "Wat we financieren",
+          "value": "Al je facturen"
+        },
+        {
+          "label": "Uitbetaling",
+          "value": "100% van het factuurbedrag"
+        },
+        {
+          "label": "Vergoeding",
+          "value": "Vanaf 2,9% van het factuurbedrag"
+        }
       ]
     },
     "traditional": {
@@ -57,10 +90,22 @@
       "text": "We financieren 60% van je openstaande debiteuren. Je volledige portefeuille dient als onderpand en wordt verpand via een pandakte.",
       "button": "Bereken Traditional Factoring",
       "specs": [
-        { "label": "Wat we financieren", "value": "60% van je portefeuille" },
-        { "label": "Onderpand", "value": "Je volledige debiteurenportefeuille" },
-        { "label": "Vastlegging", "value": "Pandakte" },
-        { "label": "Vergoeding", "value": "Vanaf 2,9% over het gefinancierde deel" }
+        {
+          "label": "Wat we financieren",
+          "value": "60% van je portefeuille"
+        },
+        {
+          "label": "Onderpand",
+          "value": "Je volledige debiteurenportefeuille"
+        },
+        {
+          "label": "Vastlegging",
+          "value": "Pandakte"
+        },
+        {
+          "label": "Vergoeding",
+          "value": "Vanaf 2,9% over het gefinancierde deel"
+        }
       ]
     }
   },
@@ -69,10 +114,22 @@
     "title": "Van debiteuren naar werkkapitaal in vier stappen",
     "lead": "Je blijft zelf factureren zoals je gewend bent. Wij financieren je debiteuren en wachten op je klanten.",
     "steps": [
-      { "title": "Debiteuren aanleveren", "text": "Je deelt al je facturen of je volledige debiteurenlijst met ons." },
-      { "title": "Beoordeling", "text": "We kijken naar je debiteuren en hun betaalgedrag, niet alleen naar je eigen balans." },
-      { "title": "Uitbetaling", "text": "100% van elke factuur bij American Factoring, of 60% van je portefeuille bij Traditional Factoring." },
-      { "title": "Afrekening", "text": "Je klanten betalen hun facturen. Wij rekenen de afgesproken vergoeding met je af." }
+      {
+        "title": "Debiteuren aanleveren",
+        "text": "Je deelt al je facturen of je volledige debiteurenlijst met ons."
+      },
+      {
+        "title": "Beoordeling",
+        "text": "We kijken naar je debiteuren en hun betaalgedrag, niet alleen naar je eigen balans."
+      },
+      {
+        "title": "Uitbetaling",
+        "text": "100% van elke factuur bij American Factoring, of 60% van je portefeuille bij Traditional Factoring."
+      },
+      {
+        "title": "Afrekening",
+        "text": "Je klanten betalen hun facturen. Wij rekenen de afgesproken vergoeding met je af."
+      }
     ]
   },
   "rekenvoorbeeld": {
@@ -95,9 +152,24 @@
     "image": "/images/foto-5-rood-wit-landschap.jpg",
     "image_alt": "Gestreepte vuurtoren in een kustlandschap",
     "pillars": [
-      { "icon": "/images/icoon-factuur.svg", "tag": "Helder", "title": "Eén vergoeding, vooraf bekend", "text": "Vanaf 2,9% van het factuurbedrag. Je weet vooraf wat het kost, zonder posten die pas later op de afrekening verschijnen." },
-      { "icon": "/images/icoon-zekerheid.svg", "tag": "Eerlijk", "title": "Zekerheid via een pandakte", "text": "De afspraken over je facturen leggen we vast in een pandakte. Dat geeft beide partijen duidelijkheid over wat van wie is." },
-      { "icon": "/images/icoon-partnerschap.svg", "tag": "Vooruit", "title": "Een vast aanspreekpunt", "text": "Je praat met mensen die je bedrijf kennen. Groeit je omzet, dan groeit de financiering mee." }
+      {
+        "icon": "/images/icoon-factuur.svg",
+        "tag": "Helder",
+        "title": "Eén vergoeding, vooraf bekend",
+        "text": "Vanaf 2,9% van het factuurbedrag. Je weet vooraf wat het kost, zonder posten die pas later op de afrekening verschijnen."
+      },
+      {
+        "icon": "/images/icoon-zekerheid.svg",
+        "tag": "Eerlijk",
+        "title": "Zekerheid via een pandakte",
+        "text": "De afspraken over je facturen leggen we vast in een pandakte. Dat geeft beide partijen duidelijkheid over wat van wie is."
+      },
+      {
+        "icon": "/images/icoon-partnerschap.svg",
+        "tag": "Vooruit",
+        "title": "Een vast aanspreekpunt",
+        "text": "Je praat met mensen die je bedrijf kennen. Groeit je omzet, dan groeit de financiering mee."
+      }
     ]
   },
   "vragen": {
@@ -105,11 +177,26 @@
     "title": "Wat ondernemers ons vaak vragen",
     "lead": "Staat je vraag er niet tussen? Neem contact op, dan lopen we je situatie samen door.",
     "items": [
-      { "question": "Wat is factoring precies?", "answer": "Bij factoring financiert een factoringmaatschappij je openstaande facturen. Bij Lighthouse kies je tussen American Factoring (100% van elke factuur uitbetaald) en Traditional Factoring (60% van je debiteurenportefeuille). Je betaalt daarvoor een vergoeding. Het is geen lening op je balans maar financiering op basis van je debiteuren." },
-      { "question": "Wat kost factoring?", "answer": "De vergoeding begint bij 2,9% van het factuurbedrag. Het precieze percentage hangt af van je debiteuren en hun kredietwaardigheid. Met het rekenvoorbeeld hierboven krijg je een eerste indruk. Je persoonlijke tarief ontvang je schriftelijk voordat je iets tekent." },
-      { "question": "Merken mijn klanten dat ik factoring gebruik?", "answer": "Dat hangt af van de vorm die bij je bedrijf past. We bespreken vooraf hoe de betaling en communicatie met je klanten lopen, zodat je relatie met hen voorop blijft staan." },
-      { "question": "Moet ik al mijn facturen inbrengen?", "answer": "Ja. Bij American Factoring financieren we altijd al je facturen, nooit een deel. Bij Traditional Factoring nemen we je volledige debiteurenportefeuille in onderpand en financieren we 60% ervan." },
-      { "question": "Wat heb ik nodig om te starten?", "answer": "Een recente debiteurenlijst, je jaarcijfers en een inschrijving bij de Kamer van Koophandel. Na een kennismakingsgesprek ontvang je een voorstel." }
+      {
+        "question": "Wat is factoring precies?",
+        "answer": "Bij factoring financiert een factoringmaatschappij je openstaande facturen. Bij Lighthouse kies je tussen American Factoring (100% van elke factuur uitbetaald) en Traditional Factoring (60% van je debiteurenportefeuille). Je betaalt daarvoor een vergoeding. Het is geen lening op je balans maar financiering op basis van je debiteuren."
+      },
+      {
+        "question": "Wat kost factoring?",
+        "answer": "De vergoeding begint bij 2,9% van het factuurbedrag. Het precieze percentage hangt af van je debiteuren en hun kredietwaardigheid. Met het rekenvoorbeeld hierboven krijg je een eerste indruk. Je persoonlijke tarief ontvang je schriftelijk voordat je iets tekent."
+      },
+      {
+        "question": "Merken mijn klanten dat ik factoring gebruik?",
+        "answer": "Dat hangt af van de vorm die bij je bedrijf past. We bespreken vooraf hoe de betaling en communicatie met je klanten lopen, zodat je relatie met hen voorop blijft staan."
+      },
+      {
+        "question": "Moet ik al mijn facturen inbrengen?",
+        "answer": "Ja. Bij American Factoring financieren we altijd al je facturen, nooit een deel. Bij Traditional Factoring nemen we je volledige debiteurenportefeuille in onderpand en financieren we 60% ervan."
+      },
+      {
+        "question": "Wat heb ik nodig om te starten?",
+        "answer": "Een recente debiteurenlijst, je jaarcijfers en een inschrijving bij de Kamer van Koophandel. Na een kennismakingsgesprek ontvang je een voorstel."
+      }
     ]
   },
   "contact": {
@@ -119,12 +206,287 @@
     "email": "",
     "telefoon": "",
     "adres": "",
-    "omzet_options": ["€100.000 – €250.000", "€250.000 – €500.000", "€500.000 – €1.000.000", "Meer dan €1.000.000"],
+    "omzet_options": [
+      "€100.000 – €250.000",
+      "€250.000 – €500.000",
+      "€500.000 – €1.000.000",
+      "Meer dan €1.000.000"
+    ],
     "placeholder": "Bijvoorbeeld: we hebben veel facturen met 60 dagen betaaltermijn en willen sneller kunnen inkopen.",
     "button": "Verstuur aanvraag",
     "msg_success": "Bedankt, je bericht is verstuurd. We nemen zo snel mogelijk contact met je op.",
     "msg_error": "Versturen is niet gelukt. Probeer het later opnieuw.",
     "bedankt_title": "Bedankt voor je bericht",
     "bedankt_text": "We hebben je aanvraag ontvangen en nemen zo snel mogelijk contact met je op."
+  },
+  "privacy": {
+    "label": "Privacy",
+    "title": "Privacyverklaring",
+    "lead": "Lighthouse Factoring verwerkt persoonsgegevens van bezoekers van deze website en van iedereen die contact met ons opneemt. Hieronder staat welke gegevens dat zijn, waarom we ze gebruiken, hoe lang we ze bewaren en welke rechten je hebt.",
+    "laatst_bijgewerkt": "8 december 2026",
+    "organisatie": {
+      "naam": "Lighthouse Factoring B.V. i.o.",
+      "email": "info@lighthouse-factoring.com",
+      "adres": "",
+      "kvk": "",
+      "telefoon": ""
+    },
+    "gegevens_title": "Welke gegevens we verwerken en waarom",
+    "gegevens_lead": "We verwerken alleen gegevens die je zelf aan ons geeft, plus de technische gegevens die nodig zijn om de website te laten werken.",
+    "gegevens": [
+      {
+        "wat": "Contactformulier: naam, bedrijf, e-mailadres, telefoonnummer, jaaromzet en je bericht",
+        "waarom": "Je aanvraag beantwoorden en een kennismakingsgesprek voeren over factoring",
+        "grondslag": "Uitvoering van of voorbereiding op een overeenkomst",
+        "bewaartermijn": "Tot 2 jaar na het laatste contact, of langer als er een klantrelatie uit volgt"
+      },
+      {
+        "wat": "Interesseformulier obligaties: naam, e-mailadres, telefoonnummer en het bedrag waarin je geïnteresseerd bent",
+        "waarom": "Je het informatiedocument en de obligatievoorwaarden toesturen en je vragen beantwoorden",
+        "grondslag": "Je verzoek om informatie, en ons gerechtvaardigd belang om belangstellenden te informeren",
+        "bewaartermijn": "Tot 2 jaar na het laatste contact; word je obligatiehouder, dan geldt de bewaartermijn uit de obligatievoorwaarden"
+      },
+      {
+        "wat": "Technische gegevens: IP-adres, browsertype en opgevraagde pagina in de logbestanden van onze hostingpartij",
+        "waarom": "De website laten werken, storingen oplossen en misbruik en spam tegengaan",
+        "grondslag": "Gerechtvaardigd belang bij een werkende en veilige website",
+        "bewaartermijn": "Maximaal 30 dagen in de logbestanden van de hostingpartij"
+      },
+      {
+        "wat": "E-mailcorrespondentie die je ons stuurt",
+        "waarom": "Je vraag behandelen en ons dossier compleet houden",
+        "grondslag": "Gerechtvaardigd belang, of uitvoering van een overeenkomst",
+        "bewaartermijn": "Zolang nodig voor de behandeling; administratie die onder de fiscale bewaarplicht valt 7 jaar"
+      }
+    ],
+    "secties": [
+      {
+        "title": "Geen cookies en geen bezoekersstatistieken",
+        "alineas": [
+          "Deze website plaatst geen cookies en gebruikt geen analyse­- of advertentiediensten. We houden dus niet bij wie de website bezoekt en we volgen je niet over andere websites. Daarom zie je hier ook geen cookiemelding.",
+          "De lettertypes van de website worden opgehaald bij Google Fonts. Daarbij ziet Google je IP-adres. Er worden geen cookies bij geplaatst."
+        ]
+      },
+      {
+        "title": "Wie je gegevens nog kunnen zien",
+        "alineas": [
+          "We verkopen je gegevens nooit en geven ze niet door voor commerciële doeleinden. We werken wel met leveranciers die namens ons gegevens verwerken. Met hen zijn verwerkersovereenkomsten gesloten.",
+          "Dat zijn: Netlify (hosting van de website en verwerking van de formulierberichten), Microsoft 365 (onze e-mail en bestandsopslag) en Google Fonts (de lettertypes van de website). Daarnaast kunnen onze accountant, adviseurs of een toezichthouder gegevens inzien wanneer dat wettelijk verplicht of noodzakelijk is.",
+          "Netlify en Microsoft kunnen gegevens ook buiten de Europese Economische Ruimte verwerken. Die doorgifte vindt plaats op basis van het EU-US Data Privacy Framework of standaard­contractbepalingen van de Europese Commissie."
+        ]
+      },
+      {
+        "title": "Beveiliging",
+        "alineas": [
+          "De website werkt uitsluitend over een beveiligde verbinding (https). Formulierberichten worden versleuteld verzonden. Toegang tot de berichten en tot onze e-mail is beperkt tot medewerkers die de gegevens nodig hebben voor hun werk en is beveiligd met tweefactorauthenticatie."
+        ]
+      },
+      {
+        "title": "Je rechten",
+        "alineas": [
+          "Je mag ons vragen welke gegevens we van je hebben en daarvan een kopie krijgen. Je mag ons vragen gegevens te corrigeren, aan te vullen, te beperken of te verwijderen, en je mag bezwaar maken tegen de verwerking. Heb je ons toestemming gegeven, dan mag je die altijd intrekken.",
+          "Stuur je verzoek naar het e-mailadres hierboven. We reageren binnen vier weken. Om te voorkomen dat we gegevens aan de verkeerde persoon geven, kunnen we je vragen je identiteit aan te tonen.",
+          "Ben je niet tevreden over hoe we met je gegevens omgaan, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens via autoriteitpersoonsgegevens.nl."
+        ]
+      },
+      {
+        "title": "Geen geautomatiseerde besluitvorming",
+        "alineas": [
+          "We nemen geen besluiten over je op basis van alleen geautomatiseerde verwerking. Bij de beoordeling van een factoringaanvraag of een inschrijving op obligaties kijkt altijd een medewerker mee."
+        ]
+      },
+      {
+        "title": "Wijzigingen",
+        "alineas": [
+          "We kunnen deze privacyverklaring aanpassen, bijvoorbeeld als we met een andere leverancier gaan werken. De datum onderaan laat zien wanneer de verklaring voor het laatst is bijgewerkt. Kijk hier dus af en toe opnieuw."
+        ]
+      }
+    ]
+  },
+  "obligaties": {
+    "label": "Obligaties",
+    "seo_title": "Obligaties · Lighthouse Factoring",
+    "seo_description": "Lighthouse Factoring financiert facturen van het Nederlandse mkb en haalt daarvoor kapitaal op met obligaties in drie series, met maandelijkse rente-uitbetaling en zekerheid op de gefinancierde facturen.",
+    "title": "Beleggen in de facturen van het Nederlandse mkb",
+    "lead": "Lighthouse Factoring koopt facturen van mkb-ondernemers en betaalt die direct uit. Het kapitaal daarvoor halen we op bij obligatiehouders. Jij ontvangt rente, maandelijks uitbetaald, met zekerheid op de facturen die met jouw geld zijn gefinancierd.",
+    "afm_vermelding": "Let op! U belegt buiten AFM-toezicht. Geen prospectusplicht voor deze activiteit.",
+    "afm_symbool": "",
+    "afm_toelichting": "Deze aanbieding valt onder de vrijstelling van de prospectusplicht. Er is dus geen door de AFM goedgekeurd prospectus. Beleggen brengt risico's met zich mee: je kunt je inleg geheel of gedeeltelijk verliezen. Lees daarom altijd eerst het informatiedocument en de obligatievoorwaarden.",
+    "informatiedocument_tekst": "Informatiedocument en obligatievoorwaarden",
+    "informatiedocument_url": "",
+    "werking_label": "Hoe het werkt",
+    "werking_title": "Van jouw inleg naar een betaalde factuur",
+    "werking_lead": "Jouw geld gaat niet naar vastgoed of naar de beurs, maar naar facturen met een betaaltermijn van maximaal 60 dagen. Die korte looptijd is de kern van het model: het geld draait meerdere keren per jaar rond.",
+    "werking_stappen": [
+      {
+        "title": "Je schrijft in",
+        "text": "Na het informatiedocument en de obligatievoorwaarden schrijf je in voor het bedrag en de serie die je kiest. Wij doen een cliëntenonderzoek, zoals een bank dat ook doet."
+      },
+      {
+        "title": "Wij kopen facturen",
+        "text": "Lighthouse koopt facturen van goedgekeurde mkb-klanten en betaalt die direct uit. Op elke factuur krijgen wij een pandrecht of een cessie."
+      },
+      {
+        "title": "De debiteur betaalt",
+        "text": "De afnemer van onze klant betaalt binnen de betaaltermijn aan Lighthouse. Het geld komt terug en wordt opnieuw ingezet."
+      },
+      {
+        "title": "Jij krijgt rente",
+        "text": "De vergoeding die onze klanten betalen, vormt de bron van jouw rente. Die wordt maandelijks uitbetaald, niet pas aan het einde van de looptijd."
+      }
+    ],
+    "series_label": "Drie series",
+    "series_title": "Welke obligatie bij je past",
+    "series_lead": "De rente, de looptijden en de minimale inleg per serie staan in het informatiedocument. Vraag het op en we sturen het je toe.",
+    "series": [
+      {
+        "tag": "Serie A",
+        "title": "Publieksobligaties",
+        "text": "Voor particuliere beleggers die een vast rendement willen met zekerheid op de gefinancierde facturen. Rente wordt maandelijks uitbetaald.",
+        "specs": [
+          {
+            "label": "Voor wie",
+            "value": "Particuliere beleggers"
+          },
+          {
+            "label": "Rente",
+            "value": ""
+          },
+          {
+            "label": "Looptijd",
+            "value": ""
+          },
+          {
+            "label": "Minimale inleg",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "tag": "Serie B",
+        "title": "Grootbeleggersobligaties",
+        "text": "Voor beleggers die een groter bedrag inleggen. Dezelfde structuur als serie A, met voorwaarden die passen bij een grotere inleg.",
+        "specs": [
+          {
+            "label": "Voor wie",
+            "value": "Grotere investeringen"
+          },
+          {
+            "label": "Rente",
+            "value": ""
+          },
+          {
+            "label": "Looptijd",
+            "value": ""
+          },
+          {
+            "label": "Minimale inleg",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "tag": "Serie C",
+        "title": "Gouden obligaties",
+        "text": "Voor beleggers die willen meegroeien met Lighthouse. Naast de rente heeft deze serie een component die meebeweegt met de onderneming.",
+        "specs": [
+          {
+            "label": "Voor wie",
+            "value": "Meegroeien met Lighthouse"
+          },
+          {
+            "label": "Rente",
+            "value": ""
+          },
+          {
+            "label": "Looptijd",
+            "value": ""
+          },
+          {
+            "label": "Minimale inleg",
+            "value": ""
+          }
+        ]
+      }
+    ],
+    "zekerheid_label": "Zekerheden",
+    "zekerheid_title": "Waarop je zekerheid krijgt",
+    "zekerheid_lead": "Een obligatie blijft een lening aan een onderneming. Wij hebben de structuur zo ingericht dat er zoveel mogelijk tegenover staat.",
+    "zekerheid_image": "/images/foto-4-witte-vuurtoren-kust.jpg",
+    "zekerheid_image_alt": "Witte vuurtoren aan de kust",
+    "zekerheid_items": [
+      {
+        "label": "Pandrecht",
+        "text": "Op de facturen die met het opgehaalde kapitaal zijn gefinancierd, krijgt Lighthouse een pandrecht of een cessie. Die zekerheden worden vastgelegd in een zekerhedenregister."
+      },
+      {
+        "label": "Stichting",
+        "text": "Een onafhankelijke Stichting Obligatiehoudersbelangen behartigt de belangen van de obligatiehouders en houdt de zekerheden."
+      },
+      {
+        "label": "Spreiding",
+        "text": "Het kapitaal gaat niet naar één onderneming, maar naar facturen van meerdere klanten op meerdere afnemers. We werken met limieten per klant en per afnemer."
+      },
+      {
+        "label": "Korte looptijd",
+        "text": "Onze klanten factureren met een betaaltermijn van maximaal 60 dagen. Daardoor is de onderliggende vordering altijd kortlopend."
+      },
+      {
+        "label": "Register",
+        "text": "Elke obligatie staat op naam in ons obligatieregister, met een eigen obligatienummer dat nooit opnieuw wordt gebruikt."
+      },
+      {
+        "label": "Maandelijks",
+        "text": "De rente wordt maandelijks uitbetaald. Je ziet dus elke maand of de structuur doet wat hij moet doen."
+      }
+    ],
+    "risico_label": "Risico's",
+    "risico_title": "Wat er mis kan gaan",
+    "risico_lead": "Hieronder staan de belangrijkste risico's. Het volledige overzicht staat in het informatiedocument en de obligatievoorwaarden. Leg nooit geld in dat je niet kunt missen.",
+    "risico_items": [
+      {
+        "title": "Je kunt je inleg verliezen",
+        "text": "Een obligatie is geen spaarrekening. Er is geen depositogarantiestelsel. Als Lighthouse haar verplichtingen niet kan nakomen, kun je je inleg geheel of gedeeltelijk verliezen."
+      },
+      {
+        "title": "Debiteurenrisico",
+        "text": "De rente en de aflossing komen uiteindelijk van de afnemers van onze klanten. Betalen die niet of te laat, dan raakt dat onze inkomsten."
+      },
+      {
+        "title": "Concentratierisico",
+        "text": "Lighthouse is een jonge onderneming met een beperkt aantal klanten. Valt een grote klant of afnemer weg, dan heeft dat relatief veel effect."
+      },
+      {
+        "title": "Geen toezicht van de AFM",
+        "text": "Op deze aanbieding is geen prospectusplicht van toepassing en de AFM houdt geen toezicht op de aanbieding. Er is dus geen door de AFM goedgekeurd prospectus."
+      },
+      {
+        "title": "Beperkt verhandelbaar",
+        "text": "De obligaties staan niet op een beurs. Je kunt ze niet zomaar tussentijds verkopen. Reken erop dat je geld voor de hele looptijd vastzit."
+      },
+      {
+        "title": "Rente kan achterblijven bij de markt",
+        "text": "De rente op je obligatie staat vast voor de looptijd. Stijgt de marktrente, dan kan jouw rente daarbij achterblijven. Ook inflatie kan je werkelijke rendement uithollen."
+      }
+    ],
+    "form_label": "Interesse",
+    "form_title": "Vraag het informatiedocument aan",
+    "form_lead": "Laat je gegevens achter. We sturen je het informatiedocument en de obligatievoorwaarden, en bellen je als je dat wilt. Je zit daarmee tot niets verplicht.",
+    "form_bedrag_options": [
+      "Tot € 25.000",
+      "€ 25.000 – € 100.000",
+      "€ 100.000 – € 250.000",
+      "Meer dan € 250.000",
+      "Weet ik nog niet"
+    ],
+    "form_serie_options": [
+      "Weet ik nog niet",
+      "Serie A – publieksobligaties",
+      "Serie B – grootbeleggersobligaties",
+      "Serie C – gouden obligaties"
+    ],
+    "form_placeholder": "Bijvoorbeeld: ik wil graag weten hoe de zekerheden precies zijn vastgelegd.",
+    "form_button": "Stuur mij het informatiedocument",
+    "form_akkoord": "Ik begrijp dat beleggen risico's met zich meebrengt en dat ik mijn inleg kan verliezen, en ik heb de risico's op deze pagina gelezen."
   }
 }

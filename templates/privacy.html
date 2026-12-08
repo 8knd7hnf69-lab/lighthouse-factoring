@@ -1,0 +1,52 @@
+{{> head}}
+{{> header}}
+
+<main id="top">
+  <section class="page-head">
+    <div class="wrap">
+      <div class="stack" style="max-width:720px">
+        <div class="eyebrow">{{privacy.label}}</div>
+        <h1>{{privacy.title}}</h1>
+        <hr class="rule">
+        <p class="lead">{{privacy.lead}}</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2>Wie verwerkt je gegevens</h2>
+      <p>De verwerkingsverantwoordelijke is {{privacy.organisatie.naam}}. Vragen over deze privacyverklaring of over je gegevens kun je stellen via de contactgegevens hieronder.</p>
+      <ul class="fit-list">
+        <li><span class="k">Onderneming</span><span>{{privacy.organisatie.naam}}</span></li>
+        <li><span class="k">E-mail</span><span><a href="mailto:{{privacy.organisatie.email}}">{{privacy.organisatie.email}}</a></span></li>
+        {{#privacy.organisatie.telefoon}}<li><span class="k">Telefoon</span><span>{{privacy.organisatie.telefoon}}</span></li>{{/privacy.organisatie.telefoon}}
+        {{#privacy.organisatie.adres}}<li><span class="k">Adres</span><span>{{privacy.organisatie.adres}}</span></li>{{/privacy.organisatie.adres}}
+        {{#privacy.organisatie.kvk}}<li><span class="k">KvK-nummer</span><span>{{privacy.organisatie.kvk}}</span></li>{{/privacy.organisatie.kvk}}
+      </ul>
+
+      <h2>{{privacy.gegevens_title}}</h2>
+      <p>{{privacy.gegevens_lead}}</p>
+      <div class="table-wrap">
+        <table class="tbl">
+          <thead><tr><th>Gegevens</th><th>Waarvoor</th><th>Grondslag</th><th>Hoe lang</th></tr></thead>
+          <tbody>
+            {{#privacy.gegevens}}<tr><td>{{wat}}</td><td>{{waarom}}</td><td>{{grondslag}}</td><td>{{bewaartermijn}}</td></tr>
+            {{/privacy.gegevens}}
+          </tbody>
+        </table>
+      </div>
+
+      {{#privacy.secties}}<h2>{{title}}</h2>
+      {{#alineas}}<p>{{.}}</p>
+      {{/alineas}}
+      {{/privacy.secties}}
+
+      <p class="note">Deze privacyverklaring is laatst bijgewerkt op {{privacy.laatst_bijgewerkt}}.</p>
+    </div>
+  </section>
+</main>
+
+{{> footer}}
+</body>
+</html>

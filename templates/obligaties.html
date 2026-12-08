@@ -1,0 +1,165 @@
+{{> head}}
+{{> header}}
+
+<main id="top">
+  <section class="page-head">
+    <div class="wrap">
+      <div class="stack" style="max-width:720px">
+        <div class="eyebrow">{{obligaties.label}}</div>
+        <h1>{{obligaties.title}}</h1>
+        <hr class="rule">
+        <p class="lead">{{obligaties.lead}}</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#interesse">{{obligaties.form_button}}</a>
+          <a class="btn btn-ghost" href="#risico">Lees eerst de risico's</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="afm-band" aria-label="Verplichte vermelding">
+    <div class="wrap">
+      <div class="afm">
+        {{#obligaties.afm_symbool}}<img class="afm-ico" src="{{obligaties.afm_symbool}}" alt="Vrijstellingsvermelding van de AFM">{{/obligaties.afm_symbool}}
+        <div>
+          <p class="afm-zin">{{obligaties.afm_vermelding}}</p>
+          <p class="note">{{obligaties.afm_toelichting}}</p>
+          {{#obligaties.informatiedocument_url}}<p><a class="dl" href="{{obligaties.informatiedocument_url}}">{{obligaties.informatiedocument_tekst}}</a></p>{{/obligaties.informatiedocument_url}}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="werking" class="steps-band">
+    <div class="wrap">
+      <div class="steps-head">
+        <div class="eyebrow">{{obligaties.werking_label}}</div>
+        <h2>{{obligaties.werking_title}}</h2>
+        <p class="lead">{{obligaties.werking_lead}}</p>
+      </div>
+      <ol class="steps">
+        {{#obligaties.werking_stappen}}<li><h3>{{title}}</h3><p>{{text}}</p></li>
+        {{/obligaties.werking_stappen}}
+      </ol>
+    </div>
+  </section>
+
+  <section id="series">
+    <div class="wrap">
+      <div class="steps-head">
+        <div class="eyebrow">{{obligaties.series_label}}</div>
+        <h2>{{obligaties.series_title}}</h2>
+        <p class="lead">{{obligaties.series_lead}}</p>
+      </div>
+      <div class="products products-3">
+        {{#obligaties.series}}<article class="product">
+          <div class="product-head"><span class="tag">{{tag}}</span><h3>{{title}}</h3></div>
+          <p>{{text}}</p>
+          <dl class="spec">
+            {{#specs}}{{#value}}<div><dt>{{label}}</dt><dd>{{value}}</dd></div>
+            {{/value}}{{/specs}}
+          </dl>
+          <a class="btn btn-navy" href="#interesse">Meer weten</a>
+        </article>
+        {{/obligaties.series}}
+      </div>
+    </div>
+  </section>
+
+  <section id="zekerheid" class="steps-band">
+    <div class="wrap split">
+      <div class="stack">
+        <div class="eyebrow">{{obligaties.zekerheid_label}}</div>
+        <h2>{{obligaties.zekerheid_title}}</h2>
+        <p class="lead">{{obligaties.zekerheid_lead}}</p>
+        <ul class="fit-list">
+          {{#obligaties.zekerheid_items}}<li><span class="k">{{label}}</span><span>{{text}}</span></li>
+          {{/obligaties.zekerheid_items}}
+        </ul>
+      </div>
+      <figure class="photo"><img src="{{obligaties.zekerheid_image}}" alt="{{obligaties.zekerheid_image_alt}}" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section id="risico">
+    <div class="wrap">
+      <div class="steps-head">
+        <div class="eyebrow">{{obligaties.risico_label}}</div>
+        <h2>{{obligaties.risico_title}}</h2>
+        <p class="lead">{{obligaties.risico_lead}}</p>
+      </div>
+      <div class="risks">
+        {{#obligaties.risico_items}}<article class="risk">
+          <h3>{{title}}</h3>
+          <p>{{text}}</p>
+        </article>
+        {{/obligaties.risico_items}}
+      </div>
+    </div>
+  </section>
+
+  <section id="interesse" class="contact">
+    <div class="wrap contact-grid">
+      <div class="stack">
+        <div class="eyebrow">{{obligaties.form_label}}</div>
+        <h2>{{obligaties.form_title}}</h2>
+        <p class="lead">{{obligaties.form_lead}}</p>
+        <p class="note afm-zin-sm">{{obligaties.afm_vermelding}}</p>
+      </div>
+      <form class="cform" id="oform" name="obligaties-interesse" action="/bedankt/" method="post" data-netlify="true" netlify-honeypot="bot-field" novalidate data-success="{{contact.msg_success}}" data-error="{{contact.msg_error}}">
+        <input type="hidden" name="form-name" value="obligaties-interesse">
+        <p class="hp" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label>Laat dit veld leeg<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label>Naam<input name="naam" autocomplete="name" required></label>
+        <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+        <label>Telefoon<input name="telefoon" type="tel" autocomplete="tel"></label>
+        <label>Serie
+          <select name="serie">
+            {{#obligaties.form_serie_options}}<option>{{.}}</option>
+            {{/obligaties.form_serie_options}}
+          </select>
+        </label>
+        <label class="full">Bedrag waaraan je denkt
+          <select name="bedrag">
+            {{#obligaties.form_bedrag_options}}<option>{{.}}</option>
+            {{/obligaties.form_bedrag_options}}
+          </select>
+        </label>
+        <label class="full">Vraag of opmerking<textarea name="vraag" placeholder="{{obligaties.form_placeholder}}"></textarea></label>
+        <label class="full check"><input type="checkbox" name="akkoord" value="ja" required><span>{{obligaties.form_akkoord}}</span></label>
+        <div class="full" style="display:flex;flex-wrap:wrap;align-items:center;gap:16px">
+          <button class="btn btn-gold" type="submit">{{obligaties.form_button}}</button>
+          <span class="msg" id="o-msg" role="status"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+{{> footer}}
+
+<script>
+(function () {
+  const form = document.getElementById('oform'), msg = document.getElementById('o-msg');
+  if (!form) return;
+  form.addEventListener('submit', async (e) => {
+    if (!form.reportValidity()) return;
+    e.preventDefault();
+    msg.textContent = '';
+    const btn = form.querySelector('button[type=submit]');
+    btn.disabled = true;
+    try {
+      const body = new URLSearchParams(new FormData(form)).toString();
+      const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+      if (!res.ok) throw new Error('mislukt');
+      form.reset();
+      msg.textContent = form.dataset.success;
+    } catch (err) {
+      msg.textContent = form.dataset.error;
+    } finally {
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
+</body>
+</html>

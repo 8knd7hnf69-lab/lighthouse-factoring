@@ -69,12 +69,21 @@ write('/', render(withPartials(read('templates/home.html')), home, home));
 const bedankt = { ...c, page: { title: `${c.contact.bedankt_title} · Lighthouse Factoring`, description: c.seo.description, url: '/bedankt/', noindex: true } };
 write('/bedankt/', render(withPartials(read('templates/bedankt.html')), bedankt, bedankt));
 
+// obligatiepagina
+const obligaties = { ...c, page: { title: c.obligaties.seo_title, description: c.obligaties.seo_description, url: '/obligaties/' } };
+write('/obligaties/', render(withPartials(read('templates/obligaties.html')), obligaties, obligaties));
+
+// privacyverklaring
+const privacy = { ...c, page: { title: `${c.privacy.title} \u00b7 Lighthouse Factoring`, description: 'Welke persoonsgegevens Lighthouse Factoring verwerkt, waarvoor, hoe lang we ze bewaren en welke rechten je hebt.', url: '/privacy/' } };
+write('/privacy/', render(withPartials(read('templates/privacy.html')), privacy, privacy));
+
 // sitemap en robots
 const today = new Date().toISOString().slice(0, 10);
+const paginas = ['/', '/obligaties/', '/privacy/'];
 fs.writeFileSync('dist/sitemap.xml', [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-  `  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod></url>`,
+  ...paginas.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`),
   '</urlset>', ''].join('\n'));
 fs.writeFileSync('dist/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 fs.cpSync('images', 'dist/images', { recursive: true });
