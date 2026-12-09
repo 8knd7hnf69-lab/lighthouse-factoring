@@ -70,7 +70,7 @@ const bedankt = { ...c, page: { title: `${c.contact.bedankt_title} · Lighthouse
 write('/bedankt/', render(withPartials(read('templates/bedankt.html')), bedankt, bedankt));
 
 // obligatiepagina
-const obligaties = { ...c, page: { title: c.obligaties.seo_title, description: c.obligaties.seo_description, url: '/obligaties/' } };
+const obligaties = { ...c, page: { title: c.obligaties.seo_title, description: c.obligaties.seo_description, url: '/obligaties/', noindex: true } };
 write('/obligaties/', render(withPartials(read('templates/obligaties.html')), obligaties, obligaties));
 
 // privacyverklaring
@@ -79,7 +79,9 @@ write('/privacy/', render(withPartials(read('templates/privacy.html')), privacy,
 
 // sitemap en robots
 const today = new Date().toISOString().slice(0, 10);
-const paginas = ['/', '/obligaties/', '/privacy/'];
+// De obligatiepagina staat bewust niet in de sitemap en heeft noindex:
+// hij is alleen bereikbaar voor wie het adres kent.
+const paginas = ['/', '/privacy/'];
 fs.writeFileSync('dist/sitemap.xml', [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
