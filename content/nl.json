@@ -135,7 +135,7 @@
   "rekenvoorbeeld": {
     "label": "Rekenvoorbeeld",
     "title": "Hoeveel werkkapitaal maak je vrij?",
-    "lead": "Kies de vorm van factoring, vul een bedrag in en zie direct wat je ontvangt en wat het kost. Bij American Factoring begint de vergoeding bij 2,9% van het factuurbedrag, bij Traditional Factoring bij 1,85% over het gefinancierde deel.",
+    "lead": "Kies de vorm van factoring, vul een bedrag in en zie direct wat je ontvangt en hoe hoog de vergoeding is. Bij American Factoring begint de vergoeding bij 2,9% van het factuurbedrag, bij Traditional Factoring bij 1,85% over het gefinancierde deel.",
     "image": "/images/sectie-cashflow.svg",
     "image_alt": "Een stapel facturen met een pijl naar een stapel munten",
     "tarief_vanaf": 2.9,
@@ -156,7 +156,7 @@
       {
         "icon": "/images/icoon-factuur.svg",
         "tag": "Helder",
-        "title": "Eén vergoeding, vooraf bekend",
+        "title": "Vooraf weten wat het kost",
         "text": "Vanaf 2,9% van het factuurbedrag bij American Factoring en vanaf 1,85% over het gefinancierde deel bij Traditional Factoring. Je weet vooraf wat het kost, zonder posten die pas later op de afrekening verschijnen."
       },
       {
@@ -180,7 +180,7 @@
     "items": [
       {
         "question": "Wat is factoring precies?",
-        "answer": "Bij factoring financiert een factoringmaatschappij je openstaande facturen. Bij Lighthouse kies je tussen American Factoring (100% van elke factuur uitbetaald) en Traditional Factoring (60% van je debiteurenportefeuille). Je betaalt daarvoor een vergoeding. Het is geen lening op je balans maar financiering op basis van je debiteuren."
+        "answer": "Bij factoring financiert een factoringmaatschappij je openstaande facturen. Bij Lighthouse kies je tussen American Factoring (100% van elke factuur uitbetaald) en Traditional Factoring (60% van je debiteurenportefeuille). Je betaalt daarvoor een vergoeding. De financiering is gebaseerd op je facturen en groeit mee met je omzet."
       },
       {
         "question": "Wat kost factoring?",
