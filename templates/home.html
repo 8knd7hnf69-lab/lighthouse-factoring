@@ -93,7 +93,7 @@
       </div>
 
       <div class="calc">
-        <form class="calc-in" id="calc" onsubmit="return false" data-share="{{rekenvoorbeeld.traditional_percentage}}">
+        <form class="calc-in" id="calc" onsubmit="return false" data-share="{{rekenvoorbeeld.traditional_percentage}}" data-min-am="{{rekenvoorbeeld.tarief_vanaf}}" data-min-tr="{{rekenvoorbeeld.tarief_vanaf_traditional}}">
           <div class="field">
             <span style="font-size:14px;font-weight:600">Vorm van factoring</span>
             <div class="seg" role="radiogroup" aria-label="Vorm van factoring">
@@ -109,7 +109,7 @@
           <div class="field">
             <label for="tarief">Vergoeding <output id="tarief-out"></output></label>
             <input type="range" id="tarief" min="{{rekenvoorbeeld.tarief_vanaf}}" max="{{rekenvoorbeeld.tarief_max}}" step="0.1" value="{{rekenvoorbeeld.tarief_vanaf}}">
-            <span class="note">{{rekenvoorbeeld.tarief_toelichting}}</span>
+            <span class="note"><span id="tarief-vanaf">Vanaf {{rekenvoorbeeld.tarief_vanaf}}%</span>. {{rekenvoorbeeld.tarief_toelichting}}</span>
           </div>
         </form>
 
@@ -211,7 +211,7 @@
 (function () {
   const $ = (id) => document.getElementById(id);
   const eur = new Intl.NumberFormat('nl-NL', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
-  const pct = (n) => n.toLocaleString('nl-NL', { maximumFractionDigits: 1 }) + '%';
+  const pct = (n) => n.toLocaleString('nl-NL', { maximumFractionDigits: 2 }) + '%';
   const SHARE = (+$('calc').dataset.share || 60) / 100;
   const SP = pct(SHARE * 100);
 
@@ -223,7 +223,16 @@
   function calc() {
     const bedrag = parseAmount($('bedrag').value);
     const trad = document.querySelector('input[name=product]:checked').value === 'traditional';
-    const tarief = +$('tarief').value;
+    const sl = $('tarief'), vorm = trad ? 'tr' : 'am';
+    if (sl.dataset.vorm !== vorm) {
+      const vanaf = trad ? $('calc').dataset.minTr : $('calc').dataset.minAm;
+      sl.dataset.vorm = vorm;
+      sl.step = trad ? '0.05' : '0.1';
+      sl.min = vanaf;
+      sl.value = vanaf;
+      $('tarief-vanaf').textContent = 'Vanaf ' + pct(+vanaf);
+    }
+    const tarief = +sl.value;
     const share = trad ? SHARE : 1;
     $('tarief-out').textContent = pct(tarief);
     $('bedrag-label').textContent = trad ? 'Openstaande debiteurenportefeuille (excl. btw)' : 'Gefactureerd bedrag (excl. btw)';

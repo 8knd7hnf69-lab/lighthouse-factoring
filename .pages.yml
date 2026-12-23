@@ -210,7 +210,10 @@ content:
       label: Omschrijving van de foto (voor blinden en Google)
       type: string
     - name: tarief_vanaf
-      label: Laagste vergoeding (%)
+      label: Laagste vergoeding American Factoring (%)
+      type: number
+    - name: tarief_vanaf_traditional
+      label: Laagste vergoeding Traditional Factoring (%)
       type: number
     - name: tarief_max
       label: Hoogste vergoeding in de schuif (%)
